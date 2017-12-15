@@ -1,0 +1,27 @@
+| name | 说明 |
+| ---------- | ---------- |
+| PHP_VERSION | php版本 |
+| MYSQL_VERSION | mysql版本 |
+| MYSQL_PORT | mysql外部端口 |
+| PHPMYADMIN_PORT | phpmyadmin访问端口  |
+| WEB_HTTP | HTTP端口 |
+| CRT_NAME | crt证书文件名称 |
+| KEY_NAME | key证书文件名称 |
+其中crt为Certificate即证书文件，key为Private Key即私钥。  
+MYSQL_PORT参数说明：  
+这个参数为mysql外网访问端口，内网访问扔为默认的3306端口。一般情况下，安装网站程序在填写端口时，如使用的是内网地址，在安装程序的时候请填写3306。  
+
+ **示例文件：**   
+\###变量模板  
+\#使用时复制此文件为.env  
+```
+PHP_VERSION=56    //56 对应php版本php5.6
+MYSQL_VERSION=5.6    //5.6 对应mysql版本5.6
+MYSQL_PORT=3307    
+PHPMYADMIN_PORT=8081
+WEB_HTTP=81
+WEB_HTTPS=444
+CRT_NAME=server    //crt证书文件名称，不含后缀名
+KEY_NAME=server    //crt证书文件名称，不含后缀名
+```
+> 不建议更改mysql版本，请在启动程序前选定mysql版本后不再修改。
