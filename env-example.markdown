@@ -1,3 +1,5 @@
+####使用说明：请复制env-example为`.env`后进行修改 :blush: 
+
 | name | 说明 |
 | ---------- | ---------- |
 | PHP_VERSION | php版本 |
