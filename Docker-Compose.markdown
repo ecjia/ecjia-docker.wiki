@@ -52,7 +52,7 @@ docker-compose up [options] [SERVICE...]
 默认情况，docker-compose up启动的容器都在前台，控制台将会同时打印所有容器的输出信息。
 如果使用 docker-compose up -d，将会在后台启动并运行所有的容器。
 - version
-格式为 d```
-ocker-compose version
+格式为 ```
+docker-compose version
 ```。  
 打印版本信息。
