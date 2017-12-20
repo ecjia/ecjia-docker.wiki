@@ -9,7 +9,7 @@
 | WEB_HTTP | HTTP端口 |
 | CRT_NAME | crt证书文件名称 |
 | KEY_NAME | key证书文件名称 |
-其中crt为Certificate即证书文件，key为Private Key即私钥。  
+其中`crt`为`Certificate`即证书文件，`key`为`Private Key`即私钥。  
 MYSQL_PORT参数说明：  
 这个参数为mysql外网访问端口，内网访问扔为默认的3306端口。一般情况下，安装网站程序在填写端口时，如使用的是内网地址，在安装程序的时候请填写3306。  
 
