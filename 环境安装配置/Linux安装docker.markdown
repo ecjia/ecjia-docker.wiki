@@ -24,6 +24,7 @@ sudo systemctl enable docker && sudo systemctl start docker
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
+鉴于国内网络问题，后续拉取 Docker 镜像十分缓慢，强烈建议安装 Docker 之后[配置国内镜像加速](配置镜像加速器?parent=环境安装配置)。
 ## Debian 安装 Docker CE: 
  
 Docker CE支持Stretch 9，Jessie 8 (LTS)，Wheezy 7.7 (LTS)操作系统版本。  
@@ -55,3 +56,4 @@ sudo systemctl enable docker && sudo systemctl start docker
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
+鉴于国内网络问题，后续拉取 Docker 镜像十分缓慢，强烈建议安装 Docker 之后[配置国内镜像加速](配置镜像加速器?parent=环境安装配置)。
