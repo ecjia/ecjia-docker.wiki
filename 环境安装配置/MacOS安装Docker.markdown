@@ -1,4 +1,4 @@
-## macOS 安装 Docker
+## MacOS 安装 Docker
 
 ### 系统要求
 
