@@ -1,0 +1,27 @@
+* ##### 启动程序时候出现：
+```
+bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+```
+**解决办法**：
+说明有程序在占用80端口，把占用端口的程序干掉，重启。
+* ##### nginx重启时出现：
+```
+could not build the server_names_hash, you should increase server_names_hash_bucket_size: 32
+```
+**解决办法**:
+在配置文件的http{}段增加一行配置
+```
+server_names_hash_bucket_size 64;
+```
+如果64还不够，那么就按32的倍数往上加。
+* ##### 在执行`Nginx -t`时，可能会遇见这样的报错:
+```
+nginx -t
+nginx: [emerg] unknown directive ";" in /etc/nginx/nginx.conf:55
+nginx: configuration file /etc/nginx/nginx.conf test failed
+```
+**解决办法**  
+这样的报错多为配置文件中有异常文字和异常符号，可以根据提示查找,  
+比如上图提示为 /etc/nginx/nginx.conf 文件的第`55`行存在代码错误，  
+使用`vim`定位到该位置，修复报错。
+* ##### 待补充
