@@ -1,0 +1,20 @@
+在默认情况下，为避免端口冲突，http，https，phpmyadmin，mysql的端口号都不为默认值。  
+**默认值**：  
+|名称        | 端口   |
+| --------   | -----:  |
+| 默认http\|https端口     | 81\|444 |
+| 默认phpmyadmin端口     | 8081 |
+| 默认mysql端口(外\|内)     | 3307\|3306 |
+| memcached端口     | 11211 |  
+你需要修改`.env`文件对应值，然后启动容器即可：
+```
+#配置端口
+MYSQL_PORT=3306    #设置mysql端口为3306
+PHPMYADMIN_PORT=8080    #设置phpmyadmin访问端口为8080
+WEB_HTTP=80    #设置http访问端口为80
+WEB_HTTPS=443    #设置https访问端口为443
+```
+>修改mysql的端口为<font color="red">mysql外网访问端口</font>，内网访问仍为默认的3306端口。  
+一般情况下，安装网站程序在填写端口时，如使用的是内网地址，在安装程序的时候请填写3306。  
+
+有关.env文件可以查看[env-example详解](env-example详解)
