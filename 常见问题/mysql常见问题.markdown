@@ -1,25 +1,21 @@
-导入数据库：
+##### 导入数据库：
 ```
 mysqldump -u用户名 -p 数据库名 > 数据库名.sql
 ```
-导出数据库：
+##### 导出数据库：
 ```
 mysql -u用户名 -p 数据库名 < 数据库名.sql
 ```
-
-更改表引擎：
+##### 更改表引擎：
 ```
 alter table 表名 engine=引擎;
 ```
 在操作前，先查看下表引擎 ```show create table 表名```;
-
-
-批量修改表引擎：
+##### 批量修改表引擎：
 ```
 SELECT CONCAT('ALTER TABLE ',表名,' ENGINE=替换后引擎;') FROM information_schema.tables WHERE table_schema="数据库名" AND ENGINE="替换前引擎";
 ```
-
-重置mysql密码
+##### 重置mysql密码
 ```
 1、sudo service mysql stop  #停止mysql服务
 2、sudo mysqld_safe --skip-grant-tables --skip-networking &    #安全模式启动mysql，--skip-networking可以避免远程无密码登录mysql。
