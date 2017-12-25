@@ -17,4 +17,4 @@ WEB_HTTPS=443    #设置https访问端口为443
 >修改mysql的端口为<font color="red">mysql外网访问端口</font>，内网访问仍为默认的3306端口。  
 一般情况下，安装网站程序在填写端口时，如使用的是内网地址，在安装程序的时候请填写3306。  
 
-有关.env文件可以查看[env-example详解](env-example详解)
+有关`.env`文件的介绍可以查看[env-example详解](env-example详解)
