@@ -7,7 +7,7 @@
 ./ecjia docker/logs/nginx/    #nginx日志目录
                               #error.log为网站错误日志
 ```
-默认没有数据（废话x2 :joy: ），启动程序后，所创建的数据会存放在 `./ecjia docker/db/`目录下。
+默认没有数据，启动程序后，所创建的数据会存放在 `./ecjia docker/db/`目录下。
 ```
 ###数据目录
 ./ecjia docker/db/mysql/    #mysql数据存放目录
