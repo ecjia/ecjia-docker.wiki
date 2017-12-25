@@ -1,0 +1,15 @@
+本程序支持查看mysql，nginx实时日志和mysql，memcached实时数据。  
+默认没有日志（好像是废话 :joy: ），启动程序后，所创建的日志会存放在 `./ecjia docker/logs/`目录下。
+```
+###日志目录
+./ecjia docker/logs/mysql/    #mysql日志目录
+                              #mysql-error.log为数据库错误日志，mysql-slow.log为数据库慢日志
+./ecjia docker/logs/nginx/    #nginx日志目录
+                              #error.log为网站错误日志
+```
+默认没有数据（废话x2 :joy: ），启动程序后，所创建的数据会存放在 `./ecjia docker/db/`目录下。
+```
+###数据目录
+./ecjia docker/db/mysql/    #mysql数据存放目录
+./ecjia docker/db/memcached/    #memcached数据存放目录
+```
