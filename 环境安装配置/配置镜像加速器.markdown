@@ -24,3 +24,19 @@ sudo service docker restart
 ```
 sudo systemctl daemon-reload && sudo systemctl restart docker
 ```
+### Windows 10
+在系统右下角托盘 Docker 图标内右键菜单选择 `Settings`，打开配置窗口后左侧导航菜单选择 `Docker Daemon`。编辑窗口内的 JSON 串，填写加速器地址，如：
+
+```json
+{
+  "registry-mirrors": [
+    "https://docker.mirrors.ustc.edu.cn"
+  ]
+}
+```
+
+编辑完成，点击 Apply 保存后 Docker 服务会重新启动。
+
+### macOS
+
+在任务栏点击 Docker for mac 应用图标 -> Perferences... -> Daemon -> Registry mirrors。在列表中填写加速器地址即可。修改完成之后，点击 `Apply & Restart` 按钮，Docker 就会重启并应用配置的镜像地址了。
