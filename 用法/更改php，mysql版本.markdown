@@ -9,8 +9,4 @@ MYSQL_VERSION=5.7    #mysql5.7版本
 
 嗯，只需要修改环境变量文件，然后启动容器即可：  
 ``` docker-compose up --build ```
->默认的php,mysql配置文件已经经过优化，可直接使用，如果你需要更改php，mysql设置，请修改  
-```
-./ecjia-docker/services/php-fpm/    #php配置文件所在路径，存放了各版本php配置文件
-./ecjia-docker/services/mysql/my.cnf    #mysql配置文件
-```
+>默认的php,mysql配置文件已经经过优化，可直接使用，如果你需要更改php，mysql设置，请查看[修改php，mysql，nginx配置](https://gitee.com/ecjia/ecjia-docker/wikis/修改php，mysql，nginx配置) 
