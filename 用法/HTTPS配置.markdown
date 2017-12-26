@@ -1,6 +1,6 @@
 本容器支持配置HTTPS，并且配置简单。
 
-1. 上传证书文件到./ecjia-docker/services/nginx/ca/目录下。
+1. 上传证书文件到`./ecjia-docker/services/nginx/ca/`目录下。
 2. 编辑.env文件WEB_HTTPS字段，指定https端口：  
 ```
 WEB_HTTPS=444 #定义https端口号为444
