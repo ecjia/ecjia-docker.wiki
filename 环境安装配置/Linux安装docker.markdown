@@ -1,3 +1,17 @@
+## 使用脚本一键安装
+Docker 官方为了简化安装流程，提供了一套便捷的安装脚本，_CentOS，Debian_ 系统上可以使用这套脚本安装：
+```
+$ curl -fsSL get.docker.com -o get-docker.sh
+$ sudo sh get-docker.sh --mirror Aliyun
+```
+执行这个命令后，脚本就会自动的将一切准备工作做好，并且把 Docker CE 的 Edge 版本安装在系统中。
+
+##### 启动 Docker CE
+```
+$ sudo systemctl enable docker
+$ sudo systemctl start docker
+```
+> 建议生产环境下手动安装
 ## CentOS 安装 Docker CE：
 
 Docker CE 支持 64 位版本 CentOS 7，并且要求内核版本不低于 3.10。  
