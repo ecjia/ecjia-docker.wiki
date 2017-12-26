@@ -1,14 +1,12 @@
 ## Docker Compose
-
 Docker Compose 是 Docker 官方编排（Orchestration）项目之一，负责快速在集群中部署分布式应用。  
-Compose 支持  `Linux,OSX,Windows`三大平台， **Docker for Mac 、Docker for Windows**  自带 docker-compose 二进制文件，安装 Docker 之后可以直接使用。  
+Compose 支持  _Linux、macOS、Windows_  10 三大平台， **Docker for Mac 、Docker for Windows** 自带 docker-compose 二进制文件，安装 Docker 之后可以直接使用。    
 ```
-$ docker-compose --version    #查看docker版本
+$ docker-compose --version
 docker-compose version 1.17.1, build 6d101fb
 ```
 ### Linux 系统：  
-##### PIP 安装  
-注： x86_64 架构的 Linux 建议按照上边的方法下载二进制包进行安装，如果您计算机的架构是 ARM (例如，树莓派)，再使用 pip 安装。
+##### PIP安装：  
 这种方式是将 Compose 当作一个 Python 应用来从 pip 源中安装。  
 执行安装命令：
 ```
