@@ -4,9 +4,9 @@ Docker 官方为了简化安装流程，提供了一套便捷的安装脚本，_
 $ curl -fsSL get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh --mirror Aliyun
 ```
-执行这个命令后，脚本就会自动的将一切准备工作做好，并且把 Docker CE 的 Edge 版本安装在系统中。
+执行这个命令后，脚本就会自动的将一切准备工作做好，并且把 Docker CE 安装在系统中。
 
-##### 启动 Docker CE
+##### 启动 Docker CE  
 ```
 $ sudo systemctl enable docker
 $ sudo systemctl start docker
