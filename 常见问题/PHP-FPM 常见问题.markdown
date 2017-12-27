@@ -8,6 +8,10 @@ ERROR: FPM initialization failed
 ```
 $ sudo kill -9 $(sudo lsof -i tcp:30001 -t)
 ```
+重启 PHP-FPM：
+```
+$ docker-compose restart ecjia-php
+```
 ##### 2. 网站无法打开，查看报错日志出现
 ```
 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.2.109, server: localhost, request: "GET / HTTP/1.1", upstream: "fastcgi://127.0.0.1:9000", host: "192.168.2.110"
@@ -22,5 +26,9 @@ netsata -an | grep 9000
 ```
 $ vim services/php-fpm/php.ini-版本号
 ```  
-一般情况下把`pm.max_children`数值慢慢调大，然后重启php-fpm后继续观察。
+一般情况下把`pm.max_children`数值慢慢调大，然后重启 PHP-FPM 后继续观察。  
+重启 PHP-FPM
+```
+$ docker-compose restart ecjia-php
+```
 ##### 3. 待补充
