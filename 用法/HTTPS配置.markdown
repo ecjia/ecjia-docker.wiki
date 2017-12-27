@@ -21,6 +21,6 @@ $ docker-compose restart
 ```
 访问`https://$服务器ip`即可访问（下图为自签证书所以提示不安全）
 ![输入图片说明](https://gitee.com/uploads/images/2017/1227/094525_60bc39dd_1661389.png "屏幕截图.png")
-> 默认的https配置是按照目前主流的https配置的，支持http2.0和新算法。  
-  如您有自定义nginx配置需求，您可修改
-`./ecjia-docker/services/nginx/nginx.conf`相关参数，重启容器即可。
+> 默认的HTTPS配置是按照目前主流的https配置的，支持HTTP2.0和新算法。  
+  如您有自定义Nginx配置需求，您可修改
+`services/nginx/nginx.conf`相关参数，重启容器即可。
