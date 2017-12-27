@@ -8,7 +8,7 @@
 $ cd logs
 ```
 2. 日志目录详解
-```
+``` sh
 ### 日志目录
 mysql    #mysql日志目录
          #mysql-error.log为数据库错误日志，mysql-slow.log为数据库慢日志
@@ -26,8 +26,8 @@ ecjia    #ecjia日志目录
 $ cd db
 ```
 2. 数据目录详解
-```
-###数据目录
-mysql    #mysql数据存放目录
+``` sh
+### 数据目录
+mysql        #mysql数据存放目录
 memcached    #memcached数据存放目录
 ```
