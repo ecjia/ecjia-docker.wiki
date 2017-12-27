@@ -1,5 +1,3 @@
-## MacOS 安装 Docker
-
 ### 系统要求
 
 [Docker for Mac](https://docs.docker.com/docker-for-mac/) 要求系统最低为 macOS 10.10.3 Yosemite。如果系统不满足需求，可以安装 [Docker Toolbox](https://docs.docker.com/toolbox/overview/)。
