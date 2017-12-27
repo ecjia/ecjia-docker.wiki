@@ -6,7 +6,7 @@
 
 ### 安装
 
-#### 使用 Homebrew 安装
+#### 1. 使用 Homebrew 安装
 
 [Homebrew](http://brew.sh/) 的 [Cask](https://caskroom.github.io/) 已经支持 Docker for Mac，因此可以很方便的使用 Homebrew Cask 来进行安装：
 
@@ -14,7 +14,7 @@
 $ brew cask install docker
 ```
 
-#### 手动下载安装
+#### 2. 手动下载安装
 
 如果需要手动下载，请点击以下链接下载 [Stable](https://download.docker.com/mac/stable/Docker.dmg) 或 [Edge](https://download.docker.com/mac/edge/Docker.dmg) 版本的 Docker for Mac。
 
@@ -23,13 +23,13 @@ $ brew cask install docker
 
 ### 运行
 
-从应用中找到 Docker 图标并点击运行。  
+1. 从应用中找到 Docker 图标并点击运行。  
 
-运行之后，会在右上角菜单栏看到多了一个鲸鱼图标，这个图标表明了 Docker 的运行状态。
+2. 运行之后，会在右上角菜单栏看到多了一个鲸鱼图标，这个图标表明了 Docker 的运行状态。
 
 ![](https://gitee.com/uploads/images/2017/1222/103325_eba9a7b9_1661389.png "屏幕截图.png")
 
-第一次点击图标，可能会看到这个安装成功的界面，点击 "Got it!" 可以关闭这个窗口。
+3. 第一次点击图标，可能会看到这个安装成功的界面，点击 "Got it!" 可以关闭这个窗口。
 
 ![](https://gitee.com/uploads/images/2017/1222/103452_62d1c048_1661389.png "屏幕截图.png")
 
@@ -37,7 +37,7 @@ $ brew cask install docker
 
 ![](https://gitee.com/uploads/images/2017/1222/103436_33aeec35_1661389.png "屏幕截图.png")
 
-启动终端后，通过命令可以检查安装后的 Docker 版本。
+4. 启动终端后，通过命令可以检查安装后的 Docker 版本。
 
 ```bash
 $ docker --version
