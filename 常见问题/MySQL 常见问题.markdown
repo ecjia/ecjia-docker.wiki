@@ -1,4 +1,9 @@
 > 一般情况下建议通过 phpMyAdmin 程序进行操作
+
+以下操作需要进入容器内部，只需要一条命令：
+```
+docker container exec -it ecjiadocker_ecjia-db_1 /bin/bash
+```
 ##### 1. 导入数据库：
 ```
 mysqldump -u用户名 -p 数据库名 > 数据库名.sql
