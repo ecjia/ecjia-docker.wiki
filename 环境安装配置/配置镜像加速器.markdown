@@ -25,4 +25,5 @@ sudo systemctl restart docker    #重启docker
 
 ### OS X
 
-在任务栏点击 Docker for mac 应用图标 -> Perferences... -> Daemon -> Registry mirrors。在列表中填写加速器地址即可。修改完成之后，点击 `Apply & Restart` 按钮，Docker 就会重启并应用配置的镜像地址了。
+在任务栏点击 Docker for mac 应用图标 -> Perferences... -> Daemon -> Registry mirrors。在列表中填写加速器地址即可。修改完成之后，点击 `Apply & Restart` 按钮，Docker 就会重启并应用配置的镜像地址了。  
+![输入图片说明](https://gitee.com/uploads/images/2017/1227/193006_6303537c_1661389.png "屏幕截图.png")
