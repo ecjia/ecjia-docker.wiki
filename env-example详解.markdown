@@ -2,13 +2,14 @@
 
 | name | 说明 |
 | ---------- | ---------- |
-| PHP_VERSION | php版本 |
-| MYSQL_VERSION | mysql版本 |
-| MYSQL_PORT | mysql外部端口 |
-| PHPMYADMIN_PORT | phpmyadmin访问端口  |
-| WEB_HTTP | HTTP端口 |
-| CRT_NAME | crt证书文件名称 |
-| KEY_NAME | key证书文件名称 |
+| PHP_VERSION | PHP 版本 |
+| MYSQL_VERSION | MySQL 版本 |
+| MYSQL_PORT | MySQL 外部访问端口 |
+| PHPMYADMIN_PORT | phpMyAdmin 外部访问端口  |
+| WEB_HTTP | HTTP 端口 |
+| WEB_HTTPS | HTTPS 端口 |
+| CRT_NAME | crt 证书文件名称 |
+| KEY_NAME | key 秘钥文件名称 |
 其中`crt`为`Certificate`即证书文件，`key`为`Private Key`即私钥。  
 > MYSQL_PORT参数说明：  
 这个参数为 MySQL 外网访问端口，内网访问扔为默认的3306端口。  
