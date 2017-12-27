@@ -1,20 +1,26 @@
-在默认情况下，为避免端口冲突，http，https，phpmyadmin，mysql的端口号都不为默认值。  
-**默认值**：  
+本程序可以自定义程序运行的端口：
+##### 默认值：  
 |名称        | 端口   |
 | --------   | -----:  |
-| 默认http\|https端口     | 81\|444 |
-| 默认phpmyadmin端口     | 8081 |
-| 默认mysql端口(外\|内)     | 3307\|3306 |
-| memcached端口     | 11211 |  
-你需要修改`.env`文件对应值，然后启动容器即可：
+| 默认 HTTP 端口     | 80 |
+| 默认 HTTPS 端口     | 443 |
+| 默认 phpMyAdmin 端口     | 8081 |
+| 默认 MySQL 外部端口     | 3306 |
+| 默认 MySQL 内部部端口     | 3306 |
+| Memcached 端口     | 11211 |  
+##### 修改端口
+1. 修改`.env`文件对应值
 ```
 #配置端口
-MYSQL_PORT=3306    #设置mysql端口为3306
-PHPMYADMIN_PORT=8080    #设置phpmyadmin访问端口为8080
-WEB_HTTP=80    #设置http访问端口为80
-WEB_HTTPS=443    #设置https访问端口为443
+MYSQL_PORT=3307    #设置MySQL端口为3307
+PHPMYADMIN_PORT=8081    #设置phpMyAdmin访问端口为 8081
+WEB_HTTP=81    #设置HTTP访问端口为 81
+WEB_HTTPS=444    #设置HTTPS访问端口为444
 ```
->修改mysql的端口为<font color="red">mysql外网访问端口</font>，内网访问仍为默认的3306端口。  
-一般情况下，安装网站程序在填写端口时，如使用的是内网地址，在安装程序的时候请填写3306。  
-
+> 修改 MySQL 的端口为<font color="red">MySQL外网访问端口</font>，内网访问仍为默认的3306端口。  
+一般情况下，安装网站程序在填写端口时，如使用的是内网地址，在安装程序的时候请填写3306。
+2. 重启容器方可生效    
+```
+$ docker-compose restart
+```  
 有关`.env`文件的介绍可以查看[env-example详解](env-example详解)
