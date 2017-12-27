@@ -39,7 +39,7 @@ sudo systemctl enable docker && sudo systemctl start docker
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
-鉴于国内网络问题，后续拉取 Docker 镜像十分缓慢，强烈建议安装 Docker 之后[配置国内镜像加速](配置镜像加速器?parent=环境安装配置)。
+> 鉴于国内网络问题，后续拉取 Docker 镜像十分缓慢，强烈建议安装 Docker 之后[配置国内镜像加速](配置镜像加速器?parent=环境安装配置)。
 ## Ubuntu 安装 Docker CE: 
  
 Docker CE支持 Artful 17.10,Zesty 17.04,Xenial 16.04 (LTS),Trusty 14.04 (LTS)统版本。  
@@ -70,5 +70,4 @@ sudo systemctl enable docker && sudo systemctl start docker
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
-### 镜像加速
-鉴于国内网络问题，后续拉取 Docker 镜像十分缓慢，强烈建议安装 Docker 之后[配置国内镜像加速](配置镜像加速器?parent=环境安装配置)。
+> 鉴于国内网络问题，后续拉取 Docker 镜像十分缓慢，强烈建议安装 Docker 之后[配置国内镜像加速](配置镜像加速器?parent=环境安装配置)。
