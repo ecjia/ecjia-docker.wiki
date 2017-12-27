@@ -15,7 +15,7 @@ $ docker-compose restart
 $ vim services/php-fpm/php.ini-版本号
 ```
 > PHP配置文件目录里包含多个版本的 PHP 的配置文件，通过后缀数字来辨别是哪个版本的 PHP 配置文件：  
-如php.ini-5.6为php5.6的的配置。
+如php.ini-5.6为 PHP5.6 的的配置。
 2. 重启容器后方可生效    
 ```
 $ docker-compose restart
