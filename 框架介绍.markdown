@@ -1,13 +1,18 @@
 ### 框架
 ![ECjia docker][1]
- **services：** 存放nginx,php-fpm,mysql,memcached,phpmyadmin配置文件  
+#### services： 
+存放nginx,php-fpm,mysql,memcached,phpmyadmin配置文件  
     - `nginx`：nginx.conf为nginx配置文件，ca为存放ca证书目录  
     - `php-fpm`：存放Dockerfile和php.ini配置  
     - `mysql`：存放my.cnf配置文件  
     - `memcached`：存放memcached Dockerfile  
- **db：** 存放mysql，memcached数据文件  
- **logs：** 存放日志  
- **www：** 存放网站数据  
- **env-example：** 默认变量变量配置文件，请复制为.env使用
+#### db：
+存放mysql，memcached数据文件  
+#### logs：
+存放日志  
+#### www：
+存放网站数据  
+#### env-example：
+默认变量变量配置文件，请复制为.env使用
 
   [1]: http://backup-1251457607.cossh.myqcloud.com/1.png
