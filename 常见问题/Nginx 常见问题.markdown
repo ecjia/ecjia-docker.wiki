@@ -9,9 +9,9 @@ $ sudo kill -9 $(sudo lsof -i tcp:80 -t)
 ```
 重启程序
 ```
-$ docker-compose restart
+$ docker-compose restart ecjia-web
 ```
-##### 2. nginx重启时出现：
+##### 2. 网站时不时无法访问，在nginx log文件时出现：
 ```
 could not build the server_names_hash, you should increase server_names_hash_bucket_size: 32
 ```
@@ -25,9 +25,8 @@ $ vim services/nginx/nginx.conf
 server_names_hash_bucket_size 64;
 ```
 如果64还不够，那么就按32的倍数往上加。
-##### 3. 在执行`Nginx -t`时，可能会遇见这样的报错:
+##### 3. 无法启动nginx，启动时报错:
 ```
-$ nginx -t
 nginx: [emerg] unknown directive ";" in /etc/nginx/nginx.conf:55
 nginx: configuration file /etc/nginx/nginx.conf test failed
 ```
@@ -37,5 +36,9 @@ nginx: configuration file /etc/nginx/nginx.conf test failed
 使用`vim`定位到该位置，修复报错。
 ```
 $ vim services/nginx/nginx.conf
+```
+重启程序
+```
+$ docker-compose restart ecjia-web
 ```
 ##### 4. 待补充
