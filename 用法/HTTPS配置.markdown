@@ -15,7 +15,7 @@ WEB_HTTPS=444 #定义https端口号为444
 CRT_NAME=server.crt    #证书名称
 KEY_NAME=server.key    #秘钥名称
 ```
-4. 重启容器后方可生效    
+4. 重启容器方可生效    
 ```
 $ docker-compose restart
 ```
