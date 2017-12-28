@@ -11,8 +11,7 @@ sudo systemctl daemon-reload    #载入配置
 sudo systemctl restart docker    #重启docker
 ```
 ### Windows 10
-在系统右下角托盘 Docker 图标内右键菜单选择 `Settings`，打开配置窗口后左侧导航菜单选择 `Docker Daemon`。编辑窗口内的 JSON 串，填写加速器地址，如：
-
+在系统右下角托盘 Docker 图标内右键菜单选择 `Settings`，打开配置窗口后左侧导航菜单选择 `Docker`。编辑窗口内的 JSON 串，填写加速器地址，如：
 ```json
 {
   "registry-mirrors": [
@@ -20,9 +19,8 @@ sudo systemctl restart docker    #重启docker
   ]
 }
 ```
-
-编辑完成，点击 Apply 保存后 Docker 服务会重新启动。
-
+编辑完成，点击 `Apply` 保存后 Docker 服务会重新启动。
+![输入图片说明](https://gitee.com/uploads/images/2017/1228/134333_8c1cd56d_1661389.png "屏幕截图.png")  
 ### OS X
 
 在任务栏点击 Docker for mac 应用图标 -> Perferences... -> Daemon -> Registry mirrors。在列表中填写加速器地址即可。修改完成之后，点击 `Apply & Restart` 按钮，Docker 就会重启并应用配置的镜像地址了。  
