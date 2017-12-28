@@ -1,3 +1,7 @@
+- 进入Nginx容器命令：
+```
+$ docker container exec -it ecjiadocker_ecjia-web_1 /bin/bash
+```
 ##### 1. 启动程序时候出现：
 ```
 bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
