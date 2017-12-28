@@ -1,3 +1,7 @@
+- 进入PHP容器命令：
+```
+$ docker container exec -it ecjiadocker_ecjia-php_1 /bin/bash
+```
 ##### 1. 在启动 PHP-FPM，出现以下错误：
 ```
 ERROR: unable to bind listening socket for address '127.0.0.1:30001': Address already in use (98)  
