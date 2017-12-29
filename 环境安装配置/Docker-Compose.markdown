@@ -7,10 +7,11 @@ docker-compose version 1.17.1, build 6d101fb
 ```
 ### Linux 系统：  
 ##### PIP安装：  
-这种方式是将 Compose 当作一个 Python 应用来从 pip 源中安装。  
+Docker Compose 采用Python编写，可以在 pip 源中安装。  
 执行安装命令：
 ```
-$ sudo pip install -U docker-compose
+#通过PIP安装 Docker Compose，因为国内访问pip官方源很慢，指定了国内镜像源
+$ sudo pip install -U docker-compose -i https://pypi.mirrors.ustc.edu.cn/simple
 ```
 可以看到类似如下输出，说明安装成功。
 ```
